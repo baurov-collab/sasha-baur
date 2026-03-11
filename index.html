@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sasha Baur — Lead AI Specialist & Multimedia Artist</title>
+  <meta name="description" content="Sasha Baur — Lead AI Specialist & Multimedia Artist at Tavrida.ART. AI video, motion, generative art.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Mono:wght@400&family=DM+Sans:ital,wght@0,300;0,400;1,300;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles/style.css">
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div id="cursor" aria-hidden="true">
+    <div class="cursor-h"></div>
+    <div class="cursor-v"></div>
+    <div class="cursor-dot"></div>
+  </div>
+
+  <!-- Loader -->
+  <div id="loader" aria-hidden="true">
+    <div class="loader-inner">
+      <span class="loader-name">SASHA BAUR</span>
+      <span class="loader-bar"></span>
+    </div>
+  </div>
+
+  <!-- Fixed Nav — logo only on index -->
+  <nav id="nav">
+    <a href="index.html" class="nav-logo">SASHA BAUR</a>
+  </nav>
+
+  <!-- Hero — 600vh scroll driver -->
+  <div class="hero-driver">
+    <div class="hero-sticky">
+
+      <video
+        id="hero-video"
+        src="img/hero.mp4"
+        preload="metadata"
+        muted
+        playsinline
+        aria-hidden="true"
+      ></video>
+
+      <div class="hero-overlay" aria-hidden="true"></div>
+
+      <!-- Hero UI -->
+      <div class="hero-content">
+        <div class="hero-bottom">
+          <nav class="hero-nav-big" aria-label="Main navigation">
+            <a href="work.html">WORK</a>
+            <a href="about.html">ABOUT</a>
+            <a href="contact.html">CONTACT</a>
+          </nav>
+          <span class="hero-avail">AVAILABLE 2026</span>
+        </div>
+      </div>
+
+      <!-- Scroll indicator -->
+      <div class="scroll-hint" aria-hidden="true">
+        <span class="scroll-hint-label">SCROLL</span>
+        <div class="scroll-hint-line"></div>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="assets/scripts/script.js"></script>
+</body>
+</html>
